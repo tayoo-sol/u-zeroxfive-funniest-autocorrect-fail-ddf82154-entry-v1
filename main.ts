@@ -8,7 +8,7 @@ import { join } from "node:path";
 const LINE =
   "Autocorrect changed 'I'll bring the salad' to 'I'll bring the Satan' and now I'm not invited to Thanksgiving.";
 
-// The gate allows 1-199 characters; this line is 111. Refuse to write
+// The gate allows 1-199 characters; this line is 109. Refuse to write
 // anything longer, or anything with leading or trailing whitespace, so a
 // future edit can never break the gate.
 if (LINE.length < 1 || LINE.length > 199 || LINE.trim() !== LINE) {
